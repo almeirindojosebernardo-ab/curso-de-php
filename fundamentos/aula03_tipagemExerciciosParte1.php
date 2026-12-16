@@ -1,4 +1,5 @@
 <?php
+declare(strict_types=1);
 /**
  * Exercícios (12)
  * 1.  Cria uma variável, atribui-lhe um int, depois uma string, depois um float, e mostra o var_dump
